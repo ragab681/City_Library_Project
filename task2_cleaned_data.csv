@@ -386,17 +386,17 @@ checkout_id,member_id,book_id,checkout_date,return_date,first_name,last_name,gra
 10002,1049,520,2025-07-11,Not Returned,Ahmed,Gamal,6.0,Heliopolis,Active,2023-06-10,The Copper Telescope,Jasmine Wahdan,Science Fiction,136,2009.0,Oasis Books
 10003,1062,525,2025-07-05,Not Returned,Tarek,Adel,7.0,Zamalek,Active,2023-01-22,Storms and Sailboats,Mahmoud Rafei,Adventure,297,2015.0,Oasis Books
 10004,1065,520,2025-07-07,Not Returned,Adam,Fahmy,6.0,Zamalek,Active,2025-07-12,The Copper Telescope,Jasmine Wahdan,Science Fiction,136,2009.0,Oasis Books
-10005,1104,515,2025-07-07,Not Returned,Unregistered,Unregistered,0.0,Unknown,Unregistered,N/A,Songs of the Oasis,Hoda Bakry,Poetry,316,2022.0,Cairo Young Readers
+10005,1104,515,2025-07-07,Not Returned,Unregistered,Unregistered,0.0,,,N/A,Songs of the Oasis,Hoda Bakry,Poetry,316,2022.0,Cairo Young Readers
 10006,1009,503,2025-07-09,Not Returned,Hassan,Saleh,6.0,Maadi,Active,2025-04-25,The Lantern Maker,Adel Roushdy,Historical,259,0.0,Nile Press
 10007,1063,522,2025-07-07,Not Returned,Layla,Fouad,6.0,Zamalek,Active,2024-06-21,The Puzzle Merchant,Karim Elwy,Mystery,104,2016.0,Cairo Young Readers
 10008,1022,511,2025-07-12,Not Returned,Youssef,Fouad,7.0,Maadi,Active,2025-02-28,Winter in Alexandria,Farida Anwar,Historical,117,2016.0,Nile Press
 10009,1029,523,2025-07-09,Not Returned,Rana,Kamel,6.0,Nasr City,Active,2023-04-03,Footsteps in the Dust,Laila Shokry,Historical,276,2018.0,Oasis Books
-10010,1201,509,2025-07-10,Not Returned,Unregistered,Unregistered,0.0,Unknown,Unregistered,N/A,Marbles and Mirrors,Diaa Sultan,Mystery,221,2011.0,Nile Press
+10010,1201,509,2025-07-10,Not Returned,Unregistered,Unregistered,0.0,,,N/A,Marbles and Mirrors,Diaa Sultan,Mystery,221,2011.0,Nile Press
 10011,1005,513,2025-07-10,Not Returned,Youssef,Halim,9.0,Maadi,Active,2024-05-05,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books
-10012,1104,526,2025-07-05,Not Returned,Unregistered,Unregistered,0.0,Unknown,Unregistered,N/A,The Clockwork Orchard,Mahmoud Rafei,Science Fiction,125,2016.0,Delta House
+10012,1104,526,2025-07-05,Not Returned,Unregistered,Unregistered,0.0,,,N/A,The Clockwork Orchard,Mahmoud Rafei,Science Fiction,125,2016.0,Delta House
 10013,1058,518,2025-07-08,Not Returned,Lina,Mansour,8.0,Heliopolis,Active,2025-07-20,The Ninth Lighthouse,Hani Nagati,Adventure,163,2011.0,Delta House
 10014,1002,521,2025-07-08,Not Returned,Fares,Saleh,9.0,Maadi,Active,N/A,A Garden of Equations,Karim Elwy,Science,211,2024.0,Cairo Young Readers
-10015,1150,530,2025-07-10,Not Returned,Unregistered,Unregistered,0.0,Unknown,Unregistered,N/A,The Sandstone Key,Sara Tantawy,Adventure,208,2012.0,Oasis Books
+10015,1150,530,2025-07-10,Not Returned,Unregistered,Unregistered,0.0,,,N/A,The Sandstone Key,Sara Tantawy,Adventure,208,2012.0,Oasis Books
 10016,1041,504,2025-07-05,Not Returned,Nada,Rashad,7.0,Nasr City,Active,2024-04-02,Rooftop Astronomers,Adel Roushdy,Science,319,2009.0,Cairo Young Readers
 10017,1055,526,2025-07-11,Not Returned,Mostafa,Kamel,9.0,Heliopolis,Active,2025-01-04,The Clockwork Orchard,Mahmoud Rafei,Science Fiction,125,2016.0,Delta House
 10018,1061,513,2025-07-06,Not Returned,Ziad,Fahmy,9.0,Zamalek,Inactive,2023-04-27,Circuits for Beginners,Galal Mounir,Science,294,2021.0,Oasis Books
@@ -406,5 +406,5 @@ checkout_id,member_id,book_id,checkout_date,return_date,first_name,last_name,gra
 10022,1003,501,2025-07-08,Not Returned,Bassel,Hegazy,6.0,Maadi,Active,2025-04-23,The Silver Kite,Amina Darwish,Adventure,128,2017.0,Nile Press
 10023,1017,507,2025-07-11,Not Returned,Adam,Badr,9.0,Maadi,Active,2025-07-12,Fossils and Fireflies,Dalia Serry,Science,160,2024.0,Nile Press
 10024,1061,504,2025-07-06,Not Returned,Ziad,Fahmy,9.0,Zamalek,Inactive,2023-04-27,Rooftop Astronomers,Adel Roushdy,Science,319,2009.0,Cairo Young Readers
-10025,1201,523,2025-07-08,Not Returned,Unregistered,Unregistered,0.0,Unknown,Unregistered,N/A,Footsteps in the Dust,Laila Shokry,Historical,276,2018.0,Oasis Books
+10025,1201,523,2025-07-08,Not Returned,Unregistered,Unregistered,0.0,,,N/A,Footsteps in the Dust,Laila Shokry,Historical,276,2018.0,Oasis Books
 10026,1041,512,2025-07-06,Not Returned,Nada,Rashad,7.0,Nasr City,Active,2024-04-02,The Cartographer's Cat,Farida Anwar,Adventure,238,2022.0,Delta House
