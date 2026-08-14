@@ -1,0 +1,38 @@
+
+TASK 1 - SQL ANSWERS
+City Library After School Program
+
+1. What did each of the three data integration steps add?
+
+Step 1 - Database Combine:
+The first step combined the Members, Checkouts, and Books tables using the related member_id and book_id fields. This created a dataset where each checkout record contained the member information and the basic book information. The result contained 391 checkout records and 13 columns.
+
+Step 2 - JSON Enrichment:
+The second step added additional book details from the JSON source using book_id as the matching key. The added information included genre, pages, publication_year, and publisher. After this step, the dataset contained 391 records and 17 columns.
+
+Step 3 - Reading Kickoff Integration:
+The third step added the Reading Kickoff checkout records collected from the HTML webpage. The webpage contained 26 additional checkout records. These records were standardized to match the checkout structure and then combined with the existing checkout records. The final combined dataset contained 417 records and 17 columns.
+
+2. What is the difference between getting data from a webpage and getting data from an API, and why is this important for this project?
+
+Webpage data is presented as human-readable HTML and usually requires parsing and extraction before it can be used for analysis. API data is provided in a structured format designed for programs to consume directly, such as JSON. This difference is important in this project because the Reading Kickoff data was available on a webpage and had to be extracted and standardized before it could be combined with the database data. In contrast, the book details were provided as structured JSON data, which made them easier to load and merge using book_id.
+
+3. What is the number of checkouts for each member?
+
+The number of checkouts for each member was calculated by grouping the combined dataset by first_name, last_name, and member_id, then counting the checkout records.
+
+4. Which books were written by authors whose names start with the letter M?
+
+The author column was filtered to select authors whose names start with the letter M. Duplicate book records were removed so that each matching book appeared only once.
+
+5. What are the top 5 most borrowed books?
+
+The top five books were calculated by grouping the combined dataset by book_id and title, counting the checkout records, and sorting the results in descending order.
+
+6. Which are the top 10 members with the highest number of checkouts?
+
+The top 10 members were calculated by grouping the combined dataset by first_name, last_name, and member_id, counting their checkout records, sorting the counts in descending order, and selecting the first 10 members.
+
+7. How were the neighborhood results generated?
+
+The combined dataset was filtered for the selected neighborhood, Maadi. The checkout records were sorted from the newest to the oldest using checkout_date. The first 10 records were skipped, and the next 10 records were selected.
